@@ -8,7 +8,7 @@
 
 ### AI 에이전트를 위해 처음부터 설계된 차세대 운영체제
 
-**[English](./README.md)** · **[한국어](./README.ko.md)** · **[벤치마크 측정 방법론](./benchmarks/METHODOLOGY.md)** · **[벤치마크 워크로드 제안하기](https://github.com/daystar7777/FreeModOS_dist/issues/new?template=workload_request.md)**
+**[English](./README.md)** · **[한국어](./README.ko.md)** · **[풀영상 보기 (YouTube)](https://youtu.be/zbwVKBNxbEI)** · **[34초 쇼츠 보기](https://youtube.com/shorts/rWf8cjHllgQ)** · **[측정 방법론](./benchmarks/METHODOLOGY.md)** · **[벤치마크 제안](https://github.com/daystar7777/FreeModOS_dist/issues/new?template=workload_request.md)**
 
 <p>
   <img src="https://img.shields.io/badge/Status-Coming%20Soon-10B981?style=for-the-badge" alt="Coming Soon" />

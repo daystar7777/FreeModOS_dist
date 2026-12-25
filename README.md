@@ -8,7 +8,7 @@
 
 ### The AI-Native Operating System — Built From Scratch
 
-**[English](./README.md)** · **[한국어](./README.ko.md)** · **[Benchmark Methodology](./benchmarks/METHODOLOGY.md)** · **[Request a Workload Benchmark](https://github.com/daystar7777/FreeModOS_dist/issues/new?template=workload_request.md)**
+**[English](./README.md)** · **[한국어](./README.ko.md)** · **[Watch Full Demo (YouTube)](https://youtu.be/PiSPp_G2xfc)** · **[Watch 34s Shorts](https://youtube.com/shorts/9o1bWTuanKk)** · **[Methodology](./benchmarks/METHODOLOGY.md)** · **[Request Benchmark](https://github.com/daystar7777/FreeModOS_dist/issues/new?template=workload_request.md)**
 
 <p>
   <img src="https://img.shields.io/badge/Status-Coming%20Soon-10B981?style=for-the-badge" alt="Coming Soon" />
